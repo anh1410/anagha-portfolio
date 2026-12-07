@@ -1,34 +1,25 @@
-# hi, i'm anagha 
+# anagha-portfolio
 
-**[live here →](https://anh1410.github.io/anagha-portfolio/)**
+My personal portfolio site. Live at https://anh1410.github.io/anagha-portfolio/
 
-this is my portfolio. 
+## Why I built it
 
-i'm a B.Tech CCE student at NMAM Institute of Technology, and somewhere along the way "let me learn to code" turned into freelancing full-stack builds, deploying school servers at 11pm, and writing a load balancer in C++ because apparently I needed to know what a WAF is at 2am. this site is basically a highlight reel of that chaos, dressed up in lavender and chrome so it doesn't look like one.
+Recruiters were going to look at my resume anyway. I wanted them to land on a page that shows my work and feels like me, instead of a template.
 
-## what's actually here
+## What's on it
 
-- **StockOS** — an inventory + repair-ticket system I built (and still maintain) for a real client. 8 modules, a transaction ledger, and enough audit-trail enforcement to make sure nobody can quietly delete their mistakes.
-- **SynapSet** — the project I'm proudest of. It reads syllabi, understands Bloom's taxonomy better than I did in school, and uses constraint optimization to assemble exam papers that are actually balanced. Built for a real school that was tired of manually writing question papers.
-- **MiniADC** — a C++ load balancer / WAF because I wanted to know what happens under the hood of the infrastructure everyone takes for granted. Turns out: a lot of async I/O and yelling at segfaults.
-- **voiceNova** — built this one for myself first. My brain doesn't do neat to-do lists, so I made an app that lets me just talk and figures out the tasks later.
+- A short intro, my experience and the projects I've built, with links to their repos.
+- My skills, contact links and a downloadable resume.
+- Glass-style cards, a custom cursor and a floating background, animated with Framer Motion.
+- All the content lives in one file, `src/data.js`, so updating it is quick.
 
-## the site itself
+## Tech
 
-- React + Vite, Tailwind v4, Framer Motion
-- glassmorphic cards, a chrome border that shimmers if you stare at it long enough
-- a cursor that follows you around like it has somewhere to be
-- zero dark mode toggle because I designed this to be loud and bright on purpose, sorry not sorry
+React, Vite, Tailwind CSS v4, Framer Motion. Deployed to GitHub Pages with a GitHub Actions workflow on every push to `main`.
 
-## running it locally
+## Run it locally
 
 ```bash
 npm install
 npm run dev
 ```
-
-that's it. no ceremony.
-
-## why this exists
-
-mostly because recruiters were going to look at a resume PDF anyway, and I'd rather they land somewhere that feels like me — a little extra, a little glowy, held together by genuine effort instead of a template.
